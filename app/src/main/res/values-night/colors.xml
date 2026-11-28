@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DARK THEME -->
+    <color name="background_dark">#0B0F12</color>
+
+    <!-- Dark Grey/Blue cards -->
+    <color name="card_dark">#161C22</color>
+
+    <color name="primary_tennis_lime">#C8F169</color>
+    <color name="text_main">#F5F7F4</color>
+    <color name="text_secondary">#A6B0B8</color>
+    <color name="border_dark">#4D293139</color>
+
+    <!-- 85% Black overlay for deep dark mode -->
+    <color name="bg_overlay">#D9000000</color>
+
+    <color name="error_red">#CF6679</color>
+</resources>

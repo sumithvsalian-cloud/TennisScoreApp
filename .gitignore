@@ -1,0 +1,20 @@
+# Gradle & Build Outputs
+.gradle/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local Configuration
+local.properties
+
+# IDE & OS Files
+*.iml
+/.idea/
+.DS_Store
+Thumbs.db

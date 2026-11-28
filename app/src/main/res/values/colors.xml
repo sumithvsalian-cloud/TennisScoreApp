@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LIGHT THEME -->
+    <color name="background_dark">#F4F7F6</color>
+
+    <!-- Make the cards pure white so they stand out -->
+    <color name="card_dark">#FFFFFF</color>
+
+    <color name="primary_tennis_lime">#4A8522</color>
+    <color name="text_main">#1A1D20</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="border_dark">#26000000</color>
+
+    <!-- 80% white overlay: allows the background photo to show through beautifully while keeping text readable and making the pure white cards pop -->
+    <color name="bg_overlay">#CCFFFFFF</color>
+
+    
+    
+    <color name="error_red">#B00020</color>
+</resources>
